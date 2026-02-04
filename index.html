@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tinder Clone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <input type="radio" name="tab" id="tab-inicio" checked hidden>
+    <input type="radio" name="tab" id="tab-mensagens" hidden>
+    <input type="radio" name="tab" id="tab-perfil" hidden>
+
+    <header>
+        <nav class="navbar">
+            <label for="tab-inicio"><i class="fa-solid fa-fire"></i></label>
+            <label for="tab-mensagens"><i class="fa-solid fa-comment"></i></label>
+            <label for="tab-perfil"><i class="fa-solid fa-user"></i></label>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="tela">
+            <input type="radio" name="perfil" id="p1" checked hidden>
+            <input type="radio" name="perfil" id="p2" hidden>
+            <input type="radio" name="perfil" id="p3" hidden>
+
+            <div class="perfis">
+                <div class="perfil p1">
+                    <div class="foto">
+                        <img src="./imagem/mulher-sorridente.avif" alt="Alexandra">
+                        <div class="foto-e-texto">
+                            <h2>Alexandra Santos, 21</h2>
+                            <p class="bio">Adoro viajar e conhecer novas culturas.</p>
+                        </div>
+                    </div>
+                    <div class="acoes">
+                        <label for="p2" class="acao"><i class="fa-solid fa-x"></i></label>
+                        <label for="p2" class="acao"><i class="fa-solid fa-star"></i></label>
+                        <label for="p2" class="acao"><i class="fa-solid fa-heart"></i></label>
+                    </div>
+                </div>
+
+                <div class="perfil p2">
+                    <div class="foto">
+                        <img src="./imagem/camila rocha.jpg" alt="Camila">
+                        <div class="foto-e-texto">
+                            <h2>Camila Rocha, 21</h2>
+                            <p class="bio">Aventureira, café lover e trilhas.</p>
+                        </div>
+                    </div>
+                    <div class="acoes">
+                        <label for="p3" class="acao"><i class="fa-solid fa-x"></i></label>
+                        <label for="p3" class="acao"><i class="fa-solid fa-star"></i></label>
+                        <label for="p3" class="acao"><i class="fa-solid fa-heart"></i></label>
+                    </div>
+                </div>
+
+                <div class="perfil p3">
+                    <div class="foto">
+                        <img src="./imagem/bruna.jpg" alt="Bruna">
+                        <div class="foto-e-texto">
+                            <h2>Bruna Silva, 23</h2>
+                            <p class="bio">Filmes, fotografia e viagens curtas.</p>
+                        </div>
+                    </div>
+                    <div class="acoes">
+                        <label for="p1" class="acao"><i class="fa-solid fa-x"></i></label>
+                        <label for="p1" class="acao"><i class="fa-solid fa-star"></i></label>
+                        <label for="p1" class="acao"><i class="fa-solid fa-heart"></i></label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="mensagens" class="tela">
+            <h2>Mensagens</h2>
+            <div class="chat">
+                <p><strong>Você:</strong> Oii 😄</p>
+                <p><strong>Alexandra:</strong> Oii! Tudo bem?</p>
+                <p><strong>Você:</strong> Tudo sim! E você?</p>
+                <p><strong>Alexandra:</strong> Também! Quer sair para um café?</p>
+                <p>
+                    <strong>Você:</strong> Claro! Adoro café ☕
+                </p>
+            </div>
+        </section>
+
+        <section id="perfil" class="tela">
+            <div class="perfil-card">
+                <img src="./imagem/patrick.jpg" alt="Patrick" class="perfil-avatar">
+                <h3>Patrick, 24</h3>
+                <button class="botao-editar">Editar Perfil</button>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>
